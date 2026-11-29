@@ -1,52 +1,67 @@
 OT | au1rxx | hysteria2-1827145136
 OT | pawdroid | 新西兰+V2CROSS.COM
 OT | steam100 | HTTP-1
-CA | zhuhai | CA - zhuhai.uk
+FR | zhuhai | FR - zhuhai.uk
 OT | au1rxx | hysteria2-1827145159
 OT | pawdroid | 新西兰+V2CROSS.COM #2
-OT | steam100 | HTTP-2
-DE | zhuhai | DE - zhuhai.uk
+OT | steam100 | HTTP-10
+FR | zhuhai | FR - zhuhai.uk 02
 OT | au1rxx | hysteria2-1827145501
-OT | pawdroid | 爱沙尼亚+V2CROSS.COM
-OT | steam100 | HTTP-3
-DE | zhuhai | DE - zhuhai.uk 02
+OT | pawdroid | 新西兰+V2CROSS.COM #3
+OT | steam100 | HTTP-11
+DE | zhuhai | DE - zhuhai.uk
 OT | au1rxx | hysteria2-1827145632
-SG | pawdroid | 新加坡+Amazon数据中心
-OT | steam100 | HTTP-4
-HK | zhuhai | HK - zhuhai.uk 02
+OT | pawdroid | 新西兰+V2CROSS.COM #4
+OT | steam100 | HTTP-12
+HK | zhuhai | HK - zhuhai.uk
 OT | au1rxx | hysteria2-1827145791
-UK | pawdroid | 英国+伦敦南岸大学
+OT | pawdroid | 爱沙尼亚+V2CROSS.COM
+OT | steam100 | HTTP-13
 JP | zhuhai | JP - zhuhai.uk
 OT | au1rxx | hysteria2-1827145810
-UK | pawdroid | 英国+伦敦南岸大学 #2
-NL | zhuhai | NL - zhuhai.uk
+OT | pawdroid | 爱沙尼亚+V2CROSS.COM #2
+OT | steam100 | HTTP-14
+OT | zhuhai | IN - zhuhai.uk
 OT | au1rxx | hysteria2-1827145886
-US | pawdroid | 美国+V2CROSS.COM
-OT | zhuhai | BR - zhuhai.uk
+OT | pawdroid | 西班牙+V2CROSS.COM
+OT | steam100 | HTTP-15
+OT | zhuhai | IN - zhuhai.uk 02
 OT | au1rxx | hysteria2-1827187993
-OT | zhuhai | IL - zhuhai.uk
+OT | pawdroid | 西班牙+V2CROSS.COM #2
+OT | steam100 | HTTP-2
+OT | zhuhai | IT - zhuhai.uk
 OT | au1rxx | hysteria2-1827534250
-OT | zhuhai | MX - zhuhai.uk
+UK | pawdroid | 英国+V2CROSS.COM
+OT | steam100 | HTTP-5
+OT | zhuhai | LT - zhuhai.uk
 OT | au1rxx | hysteria2-1828150748
-OT | zhuhai | TH - zhuhai.uk
+UK | pawdroid | 英国+伦敦南岸大学
+OT | steam100 | HTTP-6
+OT | zhuhai | PH - zhuhai.uk
 OT | au1rxx | hysteria2-1828371253
-OT | zhuhai | TH - zhuhai.uk 02
-OT | au1rxx | hysteria2-1828371354
-OT | zhuhai | VN - zhuhai.uk
-OT | au1rxx | hysteria2-1828371510
+US | pawdroid | 美国+V2CROSS.COM
+OT | steam100 | HTTP-7
 RU | zhuhai | RU - zhuhai.uk 01
+OT | au1rxx | hysteria2-1828371354
+OT | steam100 | HTTP-9
+RU | zhuhai | RU - zhuhai.uk 02
+OT | au1rxx | hysteria2-1828371510
+OT | steam100 | SOCKS5-3
+RU | zhuhai | RU - zhuhai.uk 03
 OT | au1rxx | hysteria2-1828371571
-SG | zhuhai | SG - zhuhai.uk
+OT | steam100 | SOCKS5-4
+RU | zhuhai | RU - zhuhai.uk 04
 OT | au1rxx | hysteria2-1828371613
-SG | zhuhai | SG - zhuhai.uk 02
+OT | steam100 | SOCKS5-8
+SG | zhuhai | SG - zhuhai.uk
 OT | au1rxx | hysteria2-1828371633
-KR | zhuhai | KR - zhuhai.uk
+SG | zhuhai | SG - zhuhai.uk 02
 OT | au1rxx | hysteria2-1828371651
-TW | zhuhai | TW - zhuhai.uk 02
+KR | zhuhai | KR - zhuhai.uk
 OT | au1rxx | hysteria2-1828371657
-US | zhuhai | US - zhuhai.uk
+KR | zhuhai | KR - zhuhai.uk 02
 OT | au1rxx | hysteria2-1828371668
-US | zhuhai | US - zhuhai.uk 01
+US | zhuhai | US - zhuhai.uk
 OT | au1rxx | hysteria2-1828372350
 US | zhuhai | US - zhuhai.uk 02
 OT | au1rxx | hysteria2-1828372412
@@ -58,10 +73,15 @@ US | zhuhai | US - zhuhai.uk 05
 OT | au1rxx | hysteria2-1828373224
 US | zhuhai | US - zhuhai.uk 06
 OT | au1rxx | hysteria2-1828373435
+US | zhuhai | US - zhuhai.uk 07
 OT | au1rxx | hysteria2-1828373437
+US | zhuhai | US - zhuhai.uk 08
 OT | au1rxx | hysteria2-1828373530
+US | zhuhai | US - zhuhai.uk 09
 OT | au1rxx | hysteria2-1828373609
+US | zhuhai | US - zhuhai.uk 10
 OT | au1rxx | hysteria2-1828373659
+US | zhuhai | US - zhuhai.uk 11
 OT | au1rxx | hysteria2-1828374270
 OT | au1rxx | hysteria2-1828374520
 OT | au1rxx | hysteria2-1828374754
@@ -278,23 +298,3 @@ OT | au1rxx | shadowsocks-1945028329
 OT | au1rxx | shadowsocks-1947294092
 OT | au1rxx | trojan-1827148746
 OT | au1rxx | trojan-1827148859
-OT | au1rxx | trojan-1827148954
-OT | au1rxx | trojan-1827149109
-OT | au1rxx | trojan-1827149167
-OT | au1rxx | trojan-1827149305
-OT | au1rxx | trojan-1827149383
-OT | au1rxx | trojan-1827149417
-OT | au1rxx | trojan-1827149560
-OT | au1rxx | trojan-1827149654
-OT | au1rxx | trojan-1827188005
-OT | au1rxx | trojan-1827188168
-OT | au1rxx | trojan-1827188340
-OT | au1rxx | trojan-1827613948
-OT | au1rxx | trojan-1827938592
-OT | au1rxx | trojan-1827955817
-OT | au1rxx | trojan-1828472626
-OT | au1rxx | trojan-1849374991
-OT | au1rxx | trojan-1853341794
-OT | au1rxx | trojan-1853348743
-OT | au1rxx | trojan-1853461582
-OT | au1rxx | trojan-1853462719
