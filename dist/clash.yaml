@@ -4,38 +4,35 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: OT | au1rxx | hysteria2-1827145501
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 160.187.100.109
+- name: OT | au1rxx | hysteria2-1827145136
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
   skip-cert-verify: true
-  sni: vpn-tw-002.fastervpn.world
   type: hysteria2
-- name: OT | pawdroid | 塞舌尔+V2CROSS.COM
+- name: AU | pawdroid | 澳大利亚+V2CROSS.COM
   type: vless
-  server: 196.242.3.9
+  server: 196.242.10.64
   port: 443
   udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   network: tcp
   tls: true
   reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
+    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
+    short-id: f29a40c384d08fe7
+  servername: 805c0et.il1.safetunn.shop
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
 - name: OT | steam100 | HTTP-1
   type: http
-  server: 134.199.192.3
-  port: 3128
-- name: FR | zhuhai | FR - zhuhai.uk
+  server: 137.31.54.52
+  port: 9443
+- name: AU | zhuhai | AU - zhuhai.uk
   type: http
-  server: 83.206.1.225
-  port: 8090
-  username: 'null'
-  password: 'null'
+  server: 150.230.14.159
+  port: 443
   tls: true
-  sni: 83.206.1.225
   skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-1827145601
   password: f87376e17da040ed04c9665ce8972930
@@ -44,24 +41,31 @@ proxies:
   skip-cert-verify: true
   sni: 138.2.73.238
   type: hysteria2
-- name: OT | pawdroid | 新西兰+V2CROSS.COM
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: FR | pawdroid | 法国+国际航空电讯集团公司(SITA)
+  type: vless
+  server: 57.129.131.200
+  port: 4443
   udp: true
-- name: OT | steam100 | HTTP-4
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  network: tcp
+  servername: 57.129.131.200
+- name: OT | steam100 | HTTP-2
   type: http
-  server: 20.98.234.24
-  port: 8080
-- name: FR | zhuhai | FR - zhuhai.uk 02
-  type: http
-  server: 80.124.109.22
-  port: 8090
+  server: 137.31.54.52
+  port: 9480
+- name: FR | zhuhai | FR - zhuhai.uk 01
+  type: vless
+  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  sni: 80.124.109.22
-  skip-cert-verify: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
 - name: OT | au1rxx | hysteria2-1827145791
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -69,94 +73,155 @@ proxies:
   skip-cert-verify: true
   sni: whatsapp.com
   type: hysteria2
-- name: 'OT | pawdroid | 新西兰+V2CROSS.COM #2'
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: JP | pawdroid | 日本+东京Amazon数据中心
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
   udp: true
-- name: OT | steam100 | HTTP-8
-  type: http
-  server: 34.43.46.91
-  port: 443
-- name: FR | zhuhai | FR - zhuhai.uk 03
-  type: http
-  server: 83.206.1.225
-  port: 8090
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   tls: true
-  skip-cert-verify: true
-- name: OT | au1rxx | hysteria2-1827145810
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: t.me
-  type: hysteria2
-- name: 'OT | pawdroid | 新西兰+V2CROSS.COM #3'
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: OT | steam100 | SOCKS5-10
-  type: socks5
-  server: 107.174.30.93
-  port: 1080
-- name: DE | zhuhai | DE - zhuhai.uk
+  sni: hk.catxstar.com
+- name: OT | steam100 | HTTP-3
   type: http
-  server: 158.173.154.4
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: OT | au1rxx | hysteria2-1827145886
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: 202.146.222.29
-  type: hysteria2
-- name: OT | pawdroid | 爱沙尼亚+V2CROSS.COM
+  server: 137.31.54.52
+  port: 80
+- name: FR | zhuhai | FR - zhuhai.uk 02
   type: vless
-  server: 196.196.148.85
+  server: nl-ams-ovh-01.kolhoz.fuck-rkn.xyz
   port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   network: tcp
-  tls: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: OT | steam100 | SOCKS5-11
-  type: socks5
-  server: 66.252.54.34
-  port: 1080
-- name: DE | zhuhai | DE - zhuhai.uk 02
-  type: vless
-  server: 37.114.46.218
-  port: 39001
-  uuid: 953e54bf-45a9-416c-9496-ae0e352ccac6
   flow: xtls-rprx-vision
   tls: true
-  servername: apple.com
-  client-fingerprint: chrome
+  servername: crops-video.download
+  client-fingerprint: firefox
   reality-opts:
-    public-key: 3wBQ5oS6QqWG_MJ3uDxJGUuHOSSKyLd3cLCFnVr5jx0
-    short-id: 8bdca155
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
 - name: OT | au1rxx | hysteria2-1828150748
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
   skip-cert-verify: true
   type: hysteria2
-- name: OT | pawdroid | 立陶宛+V2CROSS.COM
+- name: OT | pawdroid | 新西兰+V2CROSS.COM
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: OT | steam100 | HTTP-5
+  type: http
+  server: 134.199.192.3
+  port: 3128
+- name: FR | zhuhai | FR - zhuhai.uk 03
   type: vless
-  server: 89.40.0.183
+  server: 9.247.23.153
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: OT | au1rxx | hysteria2-1828371253
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: 103.115.109.49
+  type: hysteria2
+- name: 'OT | pawdroid | 新西兰+V2CROSS.COM #2'
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: OT | steam100 | HTTP-6
+  type: http
+  server: 20.98.234.24
+  port: 8080
+- name: FR | zhuhai | FR - zhuhai.uk 04
+  type: vless
+  server: 104.224.47.81
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: crops-video.download
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- name: OT | au1rxx | hysteria2-1828371571
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- name: 'OT | pawdroid | 新西兰+V2CROSS.COM #3'
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: OT | steam100 | SOCKS5-4
+  type: socks5
+  server: 47.254.122.220
+  port: 5443
+- name: DE | zhuhai | DE - zhuhai.uk
+  type: http
+  server: by-us-fmt-5-edge-3.bringyour.com
+  port: 7149
+  username: 06H2VKML2KPC2B9GQEGFJRQSMRKIMD8SL0I26NHFOLFM14JL899V5EHEN4
+  password: x
+  tls: true
+  sni: by-us-fmt-5-edge-3.bringyour.com
+- name: OT | au1rxx | hysteria2-1828371613
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 160.187.100.109
+  skip-cert-verify: true
+  sni: 160.187.100.109
+  type: hysteria2
+- name: OT | pawdroid | 爱沙尼亚+V2CROSS.COM
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  network: tcp
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+- name: DE | zhuhai | DE - zhuhai.uk 01
+  type: ss
+  server: 107.151.141.97
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  udp: true
+- name: OT | au1rxx | hysteria2-1828371651
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: vk.com
+  type: hysteria2
+- name: US | pawdroid | 美国+Xerox
+  type: vless
+  server: 13.141.36.121
   port: 443
   udp: true
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
@@ -165,97 +230,113 @@ proxies:
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt3.h1clayd.click
+  servername: bdc5a0t.lt1.h1clayd.click
   client-fingerprint: firefox
-- name: OT | steam100 | SOCKS5-2
-  type: socks5
-  server: 45.77.108.57
-  port: 1080
-- name: HK | zhuhai | HK - zhuhai.uk
-  type: socks5
-  server: 47.243.225.10
-  port: 8888
-  username: '123'
-  password: '123'
-- name: OT | au1rxx | hysteria2-1828371253
+- name: DE | zhuhai | DE - zhuhai.uk 02
+  type: ss
+  server: 47.254.148.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: OT | au1rxx | hysteria2-1828371657
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 103.115.109.49
+  server: 202.146.222.89
   skip-cert-verify: true
-  sni: 103.115.109.49
+  sni: 202.146.222.89
   type: hysteria2
-- name: US | pawdroid | 美国+纽约(Prudential)
-  type: vless
-  server: 48.102.48.94
+- name: DE | zhuhai | DE - zhuhai.uk 03
+  type: ss
+  server: 54.75.77.67
   port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  network: tcp
-  tls: true
-  reality-opts:
-    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
-    short-id: 8b8dd8a1c0c468d3
-  servername: ch.primarymaster.online
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: OT | steam100 | SOCKS5-3
-  type: socks5
-  server: 47.85.37.60
-  port: 1080
-- name: HK | zhuhai | HK - zhuhai.uk 02
+- name: OT | au1rxx | hysteria2-1828371668
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.89
+  skip-cert-verify: true
+  sni: t.me
+  type: hysteria2
+- name: DE | zhuhai | DE - zhuhai.uk 04
+  type: ss
+  server: 89.127.3.124
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  udp: true
+- name: OT | au1rxx | hysteria2-1828372442
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-tw-002.fastervpn.world
+  type: hysteria2
+- name: HK | zhuhai | HK - zhuhai.uk
   type: http
   server: fan.240104.xyz
   port: 443
-  username: 'null'
-  password: 'null'
   tls: true
+- name: OT | au1rxx | hysteria2-1828372531
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  port: 50160
+  server: 152.67.200.82
   skip-cert-verify: true
-- name: OT | au1rxx | hysteria2-1828371354
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
+  sni: 152-67-200-82.liao.kdns.fr
   type: hysteria2
-- name: OT | steam100 | SOCKS5-5
-  type: socks5
-  server: 204.194.54.68
-  port: 1080
 - name: JP | zhuhai | JP - zhuhai.uk
-  type: socks5
-  server: 101.36.104.239
-  port: 10808
-- name: OT | au1rxx | hysteria2-1828371510
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: css.rbxcdn.com
-  type: hysteria2
-- name: OT | steam100 | SOCKS5-6
-  type: socks5
-  server: 104.222.245.104
-  port: 20118
-- name: JP | zhuhai | JP - zhuhai.uk 02
   type: http
   server: fan.571589.xyz
   port: 443
-  username: bnVsbDpudWxs
   tls: true
-- name: OT | au1rxx | hysteria2-1828371613
+  sni: fan.571589.xyz
+- name: OT | au1rxx | hysteria2-1828372812
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 160.187.100.109
+  server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-  sni: 160.187.100.109
+  sni: speedtest.tinkoff.ru
   type: hysteria2
-- name: OT | steam100 | SOCKS5-7
-  type: socks5
-  server: 45.61.188.134
-  port: 44499
+- name: NL | zhuhai | NL - zhuhai.uk
+  type: http
+  server: 84.17.47.126
+  port: 9002
+  tls: true
+  sni: 84.17.47.126
+  skip-cert-verify: true
+- name: OT | au1rxx | hysteria2-1828373252
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  port: 50160
+  server: 152.67.200.82
+  skip-cert-verify: true
+  sni: 152.67.200.82
+  type: hysteria2
+- name: NL | zhuhai | NL - zhuhai.uk 01
+  type: vless
+  server: 185.134.203.106
+  port: 443
+  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: OT | au1rxx | hysteria2-1828373437
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: css.rbxcdn.com
+  type: hysteria2
 - name: NL | zhuhai | NL - zhuhai.uk 02
   type: vless
-  server: 55661dt.nl9.hopnode.icu
+  server: 164.5.225.125
   port: 443
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
@@ -266,93 +347,72 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
-- name: OT | au1rxx | hysteria2-1828371633
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.174
+- name: OT | au1rxx | hysteria2-1828373659
+  password: f87376e17da040ed04c9665ce8972930
+  port: 50160
+  server: 138.2.73.238
   skip-cert-verify: true
-  sni: 202.146.222.174
+  sni: www.bing.com
   type: hysteria2
-- name: OT | steam100 | SOCKS5-9
-  type: socks5
-  server: 107.174.30.94
-  port: 1080
-- name: OT | zhuhai | CZ - zhuhai.uk
+- name: OT | zhuhai | BR - zhuhai.uk
   type: http
-  server: 193.35.104.196
+  server: 134.65.17.77
   port: 443
   tls: true
-  sni: 193.35.104.196
+  sni: 134.65.17.77
   skip-cert-verify: true
-- name: OT | au1rxx | hysteria2-1828371657
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: 202.146.222.89
-  type: hysteria2
-- name: OT | zhuhai | ES - zhuhai.uk
-  type: vless
-  server: 196.242.3.9
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-- name: OT | au1rxx | hysteria2-1828371668
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: t.me
-  type: hysteria2
-- name: OT | zhuhai | ES - zhuhai.uk 02
-  type: http
-  server: 80.24.34.107
-  port: 8090
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: OT | au1rxx | hysteria2-1828372344
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: vk.com
-  type: hysteria2
-- name: OT | zhuhai | ID - zhuhai.uk
-  type: http
-  server: 103.86.116.118
-  port: 443
-  tls: true
-  sni: 103.86.116.118
-  skip-cert-verify: true
-- name: OT | au1rxx | hysteria2-1828372442
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: vpn-tw-002.fastervpn.world
-  type: hysteria2
-- name: OT | zhuhai | ID - zhuhai.uk 02
-  type: http
-  server: 178.248.73.58
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 178.248.73.58
-  skip-cert-verify: true
-- name: OT | au1rxx | hysteria2-1828372531
+- name: OT | au1rxx | hysteria2-1828374270
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: 152-67-200-82.liao.kdns.fr
+  sni: vk.com
+  type: hysteria2
+- name: OT | zhuhai | BR - zhuhai.uk 02
+  type: http
+  server: 134.65.17.77
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: OT | au1rxx | hysteria2-1828374855
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https
+  type: hysteria2
+- name: OT | zhuhai | ES - zhuhai.uk 01
+  type: vless
+  server: 164.5.225.105
+  port: 443
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 03e488t.es10.nodegate.club
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo
+    short-id: bd35558b17a4930b
+- name: OT | au1rxx | hysteria2-1828529280
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  type: hysteria2
+- name: OT | zhuhai | ID - zhuhai.uk
+  type: http
+  server: 103.86.117.202
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: OT | au1rxx | hysteria2-1828529345
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: 152.70.237.123
   type: hysteria2
 - name: OT | zhuhai | IL - zhuhai.uk
   type: vless
@@ -362,145 +422,24 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: 805c0et.il1.safetunn.shop
+  skip-cert-verify: true
   client-fingerprint: firefox
   reality-opts:
     public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
     short-id: f29a40c384d08fe7
-- name: OT | au1rxx | hysteria2-1828372812
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
-  type: hysteria2
-- name: OT | zhuhai | MX - zhuhai.uk
-  type: socks5
-  server: 144.225.47.106
-  port: 42000
-  username: DJy1T0dt
-  password: sZnD8GTz
-- name: OT | au1rxx | hysteria2-1828373224
-  password: 1671a252e2a97dc2bda4e515475931da
+- name: OT | au1rxx | hysteria2-1832650664
+  password: 84a506ca5aca505696a454d828420b3f
   port: 50160
-  server: 132.226.226.189
+  server: 140.238.213.114
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: 140.238.213.114
   type: hysteria2
-- name: OT | zhuhai | MX - zhuhai.uk 02
-  type: socks5
-  server: 144.225.47.25
-  port: 42000
-  username: DJy1T0dt
-  password: sZnD8GTz
-- name: OT | au1rxx | hysteria2-1828373252
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: 152.67.200.82
-  type: hysteria2
-- name: OT | zhuhai | PL - zhuhai.uk 01
-  type: vless
-  server: 48.102.216.95
-  port: 8444
-  uuid: 2fb565a6-5f13-4342-a4b9-8fbeb72cdb0c
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.samsung.com
-  client-fingerprint: edge
-  reality-opts:
-    public-key: ZKd5bjQ8ACciPQo_0ol7WEkUYUjGXaK9fMciQkFurF4
-    short-id: b4c823
-- name: OT | au1rxx | hysteria2-1828373437
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: css.rbxcdn.com
-  type: hysteria2
-- name: OT | zhuhai | TH - zhuhai.uk
-  type: socks5
-  server: 192.204.15.135
-  port: 42000
-  username: X3s3JteD
-  password: mpbK00Pl
-- name: OT | au1rxx | hysteria2-1828373659
-  password: f87376e17da040ed04c9665ce8972930
-  port: 50160
-  server: 138.2.73.238
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-- name: SG | zhuhai | SG - zhuhai.uk
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-- name: OT | au1rxx | hysteria2-1828374270
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: vk.com
-  type: hysteria2
-- name: KR | zhuhai | KR - zhuhai.uk
-  type: http
-  server: 152.69.230.221
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: OT | au1rxx | hysteria2-1828374520
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: css.rbxcdn.com
-  type: hysteria2
-- name: US | zhuhai | US - zhuhai.uk
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-176.100.138.42
-  password: d0rfia3gczd6
-  tls: true
-- name: OT | au1rxx | hysteria2-1828374855
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: https
-  type: hysteria2
-- name: US | zhuhai | US - zhuhai.uk 01
-  type: vless
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: grpc
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-- name: OT | au1rxx | hysteria2-1828529345
-  password: maintell
-  port: 2053
-  server: 152.70.237.123
-  skip-cert-verify: true
-  sni: 152.70.237.123
-  type: hysteria2
-- name: US | zhuhai | US - zhuhai.uk 02
-  type: socks5
-  server: 23.230.200.136
-  port: 62000
-  username: uqywawrz
-  password: tta09q3b
+- name: OT | zhuhai | IT - zhuhai.uk
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: OT | au1rxx | hysteria2-1832764034
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -508,19 +447,25 @@ proxies:
   skip-cert-verify: true
   sni: vpn-hk-004.fastervpn.world
   type: hysteria2
-- name: US | zhuhai | US - zhuhai.uk 03
-  type: http
-  server: brd.superproxy.io
-  port: 44445
-  username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.217.42
-  password: d0rfia3gczd6
-  tls: true
-- name: OT | au1rxx | hysteria2-1832765000
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- name: OT | zhuhai | IT - zhuhai.uk 02
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: OT | au1rxx | hysteria2-1832764823
+  password: gf1:gfhysteria2024
   port: 443
-  server: 103.115.109.49
+  server: 66.94.121.46
   skip-cert-verify: true
+  sni: www.broadcom.com
   type: hysteria2
+- name: OT | zhuhai | TH - zhuhai.uk
+  type: socks5
+  server: 87.81.70.239
+  port: 42000
+  username: user2523
+  password: Ksnervw2
 - name: OT | au1rxx | hysteria2-1832765364
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -528,6 +473,12 @@ proxies:
   skip-cert-verify: true
   sni: 127.0.0.1
   type: hysteria2
+- name: OT | zhuhai | TH - zhuhai.uk 02
+  type: socks5
+  server: 82.47.154.48
+  port: 42000
+  username: userMGEj
+  password: KsySvCAP
 - name: OT | au1rxx | hysteria2-1832765412
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -535,13 +486,38 @@ proxies:
   skip-cert-verify: true
   sni: t.me
   type: hysteria2
-- name: OT | au1rxx | hysteria2-1832880243
+- name: OT | zhuhai | TH - zhuhai.uk 03
+  type: socks5
+  server: 151.246.108.70
+  port: 42000
+  username: h87527jJ
+  password: fAgE2jqK
+- name: OT | au1rxx | hysteria2-1832880226
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: t.me
+  sni: whatsapp.com
   type: hysteria2
+- name: OT | zhuhai | VN - zhuhai.uk
+  type: socks5
+  server: 221.133.22.51
+  port: 62000
+  username: KUs4xRXd
+  password: 480w0Yy4
+- name: OT | au1rxx | hysteria2-1832880248
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: whatsapp.com
+  type: hysteria2
+- name: SG | zhuhai | SG - zhuhai.uk
+  type: http
+  server: 154.26.139.24
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-1832880258
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -549,6 +525,10 @@ proxies:
   skip-cert-verify: true
   sni: vk.com
   type: hysteria2
+- name: KR | zhuhai | KR - zhuhai.uk
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
 - name: OT | au1rxx | hysteria2-1832880261
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -556,6 +536,10 @@ proxies:
   skip-cert-verify: true
   sni: t.me
   type: hysteria2
+- name: KR | zhuhai | KR - zhuhai.uk 02
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
 - name: OT | au1rxx | hysteria2-1832880264
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -563,6 +547,14 @@ proxies:
   skip-cert-verify: true
   sni: t.me
   type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_2e43c127-zone-isp_proxy1-ip-178.171.0.235
+  password: fbx73bt1e7mv
+  tls: true
+  sni: brd.superproxy.io
 - name: OT | au1rxx | hysteria2-1832880276
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -570,6 +562,13 @@ proxies:
   skip-cert-verify: true
   sni: google.com
   type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk 02
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.48.4
+  password: r8rv5cfp013l
+  tls: true
 - name: OT | au1rxx | hysteria2-1832881284
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   port: 50160
@@ -577,6 +576,13 @@ proxies:
   skip-cert-verify: true
   sni: google.com
   type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk 03
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-178.171.35.221
+  password: mrlo2mp61vrn
+  tls: true
 - name: OT | au1rxx | hysteria2-1832881362
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   port: 50160
@@ -584,6 +590,13 @@ proxies:
   skip-cert-verify: true
   sni: speedtest.tinkoff.ru
   type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk 04
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_0c63a32e-zone-isp_proxy1-ip-178.171.7.219
+  password: pxcq0elxyl75
+  tls: true
 - name: OT | au1rxx | hysteria2-1832881372
   password: maintell
   port: 2053
@@ -591,6 +604,12 @@ proxies:
   skip-cert-verify: true
   sni: bing.com
   type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk 05
+  type: http
+  server: 138.199.35.196
+  port: 9002
+  tls: true
+  skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-1832881408
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   port: 50160
@@ -598,37 +617,39 @@ proxies:
   skip-cert-verify: true
   sni: www.bing.com
   type: hysteria2
-- name: OT | au1rxx | hysteria2-1832904601
+- name: US | zhuhai | US - zhuhai.uk 06
+  type: http
+  server: 138.199.35.195
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: OT | au1rxx | hysteria2-1853331608
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
+  sni: google.com
   type: hysteria2
-- name: OT | au1rxx | hysteria2-1853331545
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: httpst.mewangcai2
-  type: hysteria2
-- name: OT | au1rxx | hysteria2-1853331559
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk 07
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-95.135.29.225
+  password: z7mlwwwy0c7u
+  tls: true
 - name: OT | au1rxx | hysteria2-1853331609
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 160.187.100.109
   skip-cert-verify: true
   type: hysteria2
-- name: OT | au1rxx | hysteria2-1853331617
-  password: b0917015b656b3dd2286b5633af0c5c1
-  port: 50160
-  server: 31.57.248.176
-  skip-cert-verify: true
-  type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk 08
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-178.171.85.66
+  password: z7mlwwwy0c7u
+  tls: true
 - name: OT | au1rxx | hysteria2-1853341683
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
@@ -636,12 +657,25 @@ proxies:
   skip-cert-verify: true
   sni: bing.com
   type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk 09
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_151cd310-zone-isp_proxy1-ip-31.105.180.68
+  password: vao32zc16ysw
+  tls: true
 - name: OT | au1rxx | hysteria2-1853341738
   password: maintell
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
   type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk 10
+  type: http
+  server: 137.175.22.98
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-1853487432
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
@@ -649,6 +683,13 @@ proxies:
   skip-cert-verify: true
   sni: 8.211.175.236
   type: hysteria2
+- name: US | zhuhai | US - zhuhai.uk 11
+  type: http
+  server: brd.superproxy.io
+  port: 44445
+  username: brd-customer-hl_13d646af-zone-isp_proxy1-ip-91.108.220.3
+  password: 8h8yiwjh7k1k
+  tls: true
 - name: OT | au1rxx | hysteria2-1853487453
   password: github.com/Alvin9999-newpac/fanqiang
   port: 60111
@@ -663,19 +704,11 @@ proxies:
   skip-cert-verify: true
   sni: 132.226.226.189
   type: hysteria2
-- name: OT | au1rxx | hysteria2-1853489155
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- name: OT | au1rxx | hysteria2-1853503215
+  password: gf1:gfhysteria2024
   port: 443
-  server: 202.146.222.29
+  server: 66.94.121.46
   skip-cert-verify: true
-  sni: https3a2f2ft.me2fwangcai2efa3bfc3bcc3a1
-  type: hysteria2
-- name: OT | au1rxx | hysteria2-1854059937
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: www.bing.com
   type: hysteria2
 - name: OT | au1rxx | hysteria2-1854131186
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
@@ -689,59 +722,125 @@ proxies:
   server: 202.146.222.174
   skip-cert-verify: true
   type: hysteria2
-- name: OT | au1rxx | hysteria2-1879478887
-  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
+- name: OT | au1rxx | hysteria2-1856632184
+  password: gf1:gfhysteria2024
   port: 443
-  server: ca150a01-tmm5c0-twjnjx-1q9g2.nw4.hyhuawei.com
+  server: 5.129.235.85
   skip-cert-verify: true
-  sni: ca150a01-tmm5c0-twjnjx-1q9g2.nw4.hyhuawei.com
+  sni: vk.com
   type: hysteria2
-- name: OT | au1rxx | hysteria2-1879479896
-  password: 94d40708-8273-11ea-8fc9-f23c913c8d2b
+- name: OT | au1rxx | hysteria2-1857072036
+  password: b0917015b656b3dd2286b5633af0c5c1
+  port: 50160
+  server: 31.57.248.176
+  skip-cert-verify: true
+  sni: 31.57.248.176
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-1871753077
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 2580fc16-tmm5c0-tn28ki-mv7m.sg7.hyhuawei.com
+  server: 202.146.222.89
   skip-cert-verify: true
-  sni: 2580fc16-tmm5c0-tn28ki-mv7m.sg7.hyhuawei.com
   type: hysteria2
-- name: OT | au1rxx | hysteria2-1901880718
+- name: OT | au1rxx | hysteria2-1877087159
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: 202.146.222.29
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-1877672708
+  password: gf1:gfhysteria2024
+  port: 443
+  server: 5.129.235.85
+  skip-cert-verify: true
+  sni: t.me
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-1908518020
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: 50.7.38.243
+  skip-cert-verify: true
+  sni: promo.betust.net
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-1910185368
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
   skip-cert-verify: false
-  sni: promo.betust.net
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2049997487
-  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
-  port: 36712
-  server: 38.76.150.108
+- name: OT | au1rxx | hysteria2-2001073951
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
   skip-cert-verify: true
-  sni: 38.76.150.108
+  sni: hysteria2.local
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2050868631
-  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
-  port: 36712
-  server: 38.76.150.108
+- name: OT | au1rxx | hysteria2-2052923665
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2064837222
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2071711490
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
   skip-cert-verify: true
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2068234355
-  password: c11ff50c-f582-11ee-94df-f23c9164ca5d
-  port: 443
-  server: 64.32.13.230
-  skip-cert-verify: true
-  sni: 3afac95e-tmm5c0-u3xqxa-1q91p.los.hyhuawei.com
-  type: hysteria2
-- name: OT | au1rxx | hysteria2-2074045867
+- name: OT | au1rxx | hysteria2-2072377510
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.38
-  skip-cert-verify: true
+  server: uk-tube-01.stre4m.net
+  skip-cert-verify: false
   sni: mother-earth.fyi
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2074190234
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
+  sni: 179.254.94.184
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2074289217
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 3.16.50.88
+  skip-cert-verify: true
+  sni: vpn-us-004.fastervpn.world
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2074413414
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.163
+  skip-cert-verify: true
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2074570582
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 3.16.50.88
+  skip-cert-verify: true
   type: hysteria2
 - name: OT | au1rxx | hysteria2-2074570584
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2075649694
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46
   type: hysteria2
 - name: OT | au1rxx | hysteria2-2075649696
   password: 4afd4e1b1b0edd429b10d800a1cf64a7
@@ -757,33 +856,12 @@ proxies:
   skip-cert-verify: true
   sni: 172.87.24.53
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2075998130
-  password: ae5338ae-9a70-58c9-3d47-7d54a5675715
-  port: 443
-  server: 90d8cc5f-tpneo0-tv7dx2-py5w.sg7.hyhuawei.com
+- name: OT | au1rxx | hysteria2-2080037077
+  password: dongtaiwang.com
+  port: 23456
+  server: 198.247.124.187
   skip-cert-verify: true
-  sni: 90d8cc5f-tpneo0-tv7dx2-py5w.sg7.hyhuawei.com
-  type: hysteria2
-- name: OT | au1rxx | hysteria2-2084328747
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  skip-cert-verify: true
-  sni: 91.211.27.231
-  type: hysteria2
-- name: OT | au1rxx | hysteria2-2087930941
-  password: 40639730-e027-11ea-87ad-f23c913c8d2b
-  port: 443
-  server: 94493f48-tpneo0-tsr0am-z93q.sg7.hyhuawei.com
-  skip-cert-verify: false
-  sni: 94493f48-tpneo0-tsr0am-z93q.sg7.hyhuawei.com
-  type: hysteria2
-- name: OT | au1rxx | hysteria2-2089535300
-  password: 28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9
-  port: 443
-  server: d51c93d3-tpsyo0-ts3rye-mrtr.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: d51c93d3-tpsyo0-ts3rye-mrtr.sg7.hyhuawei.com
+  sni: 198.247.124.187
   type: hysteria2
 - name: OT | au1rxx | hysteria2-2089595085
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
@@ -792,13 +870,6 @@ proxies:
   skip-cert-verify: true
   sni: vpn-hk-004.fastervpn.world
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2089640940
-  password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
-  port: 443
-  server: 67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: 67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com
-  type: hysteria2
 - name: OT | au1rxx | hysteria2-2092013905
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -806,127 +877,165 @@ proxies:
   skip-cert-verify: true
   sni: 127.0.0.1
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2093033507
+- name: OT | au1rxx | hysteria2-2104556212
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.146
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2108263108
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  skip-cert-verify: true
+  sni: app.streamru30.net
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2108660855
+  password: Hy2@66.154.102.29#Secure
+  port: 8444
+  server: 66.154.102.29
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2114093516
+  password: 89a3f2e7-5746-437f-8bb7-0739928a4c05
+  port: 51000
+  server: 140.238.201.8
+  skip-cert-verify: true
+  sni: cn.cremedelamer.com
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2116088134
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 3.16.50.88
+  server: 202.146.222.174
   skip-cert-verify: true
-  sni: 3.16.50.88
+  sni: vpn-hk-004.fastervpn.world
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2094454493
-  password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
+- name: OT | au1rxx | hysteria2-2117887832
+  password: rwVO2tnpoCt2wi77kOxpQdMa/nr/3/qy
   port: 443
-  server: 67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com
+  server: 64.83.0.161
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2120910716
+  password: aeMYG6D9j9a9WwKELztMbmoo
+  port: 443
+  server: 107.174.40.74
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: hysteria2
+- name: OT | au1rxx | hysteria2-2120993206
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
+  port: 443
+  server: 84.32.54.215
   skip-cert-verify: false
+  sni: hy-us-102-154.w-mebel.pro
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2095296186
-  password: 28213b50-7ed5-11ee-add6-f23c91369f2d
+- name: OT | au1rxx | hysteria2-2124185290
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
   port: 443
-  server: 28e6f67c-tpsyo0-tqgocx-1plv4.nw4.hyhuawei.com
+  server: 84.32.54.215
   skip-cert-verify: true
-  sni: 28e6f67c-tpsyo0-tqgocx-1plv4.nw4.hyhuawei.com
+  sni: hy-us-102-154.w-mebel.pro
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2095296331
-  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
-  port: 443
-  server: e4a745d6-tpsyo0-tsr0v9-4lg6.nw4.hyhuawei.com
+- name: OT | au1rxx | hysteria2-2124185294
+  password: c7124b1a-1ca6-4086-8d1b-ba777674e59a
+  port: 54183
+  server: outh.yandex-cloud.org
   skip-cert-verify: true
-  sni: e4a745d6-tpsyo0-tsr0v9-4lg6.nw4.hyhuawei.com
+  sni: outh.yandex-cloud.org
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2098014176
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
+- name: OT | au1rxx | hysteria2-2124185308
+  password: ab1bc753-a43a-0001-8d61-e08d17d1e5c2
   port: 443
-  server: 203.198.86.142
-  skip-cert-verify: false
-  sni: 72755f9b-tpneo0-tsdg75-tlhh.nw4.hyhuawei.com
-  type: hysteria2
-- name: OT | au1rxx | hysteria2-2099367081
-  password: e4499a62-0cfe-11eb-ad8c-f23c9164ca5d
-  port: 443
-  server: f15d6ae8-tputc0-u8ftyw-13x18.nw4.hyhuawei.com
+  server: 176.114.83.153
   skip-cert-verify: true
-  sni: f15d6ae8-tputc0-u8ftyw-13x18.nw4.hyhuawei.com
+  sni: lazpynmupcjfvkguwy.fcloudservices.site
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2099577142
-  password: self:x6uDCwbYrdqPUcmotDvuGXOi
-  port: 8444
-  server: vps.wannian.fun
+- name: OT | au1rxx | hysteria2-2124185334
+  password: f4068b0c-ce37-4de2-9652-9e6dd86a5d49
+  port: 3006
+  server: 145.79.141.163
   skip-cert-verify: true
-  sni: vps.wannian.fun
+  sni: pl3-g75.wcloud.su
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2101654669
-  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
+- name: OT | au1rxx | hysteria2-2124185337
+  password: 964d1d46-061f-0001-9f10-8a2638f2cc8c
   port: 443
-  server: 6732e8ae-tpsyo0-tsr0v9-4lg6.sg7.hyhuawei.com
+  server: 176.114.83.154
   skip-cert-verify: true
+  sni: xyjwejnigcdsxbavjr.fcloudservices.site
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2101654695
-  password: 9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9
+- name: OT | au1rxx | hysteria2-2124185347
+  password: 3f41c413-4304-0001-8048-fe09b30ec58c
   port: 443
-  server: 4d949f5a-tpneo0-ttyyk7-1h0r9.sg7.hyhuawei.com
+  server: 176.114.83.155
   skip-cert-verify: true
+  sni: uzrwfepdkafipaehfh.fcloudservices.site
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2103360188
-  password: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
+- name: OT | au1rxx | hysteria2-2124185349
+  password: 592f61b0-ffd9-0001-b936-1c544436eb14
   port: 443
-  server: 07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com
-  skip-cert-verify: false
-  sni: 07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com
-  type: hysteria2
-- name: OT | au1rxx | hysteria2-2106323885
-  password: UTMHi2CdZDhmWKEeBcdL9r3q
-  port: 443
-  server: 156.59.254.122
+  server: 176.114.83.153
   skip-cert-verify: true
-  sni: sg.zen.fastline0927.com
+  sni: lazpynmupcjfvkguwy.fcloudservices.site
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2106323891
-  password: h_JYIv3UPQtWnndOyzshsUNJ
+- name: OT | au1rxx | hysteria2-2124185358
+  password: 2eb3f0d0-c59d-441d-8a62-566ed6367005
   port: 443
-  server: cn2.jp.fastline0927.com
+  server: 109.120.152.206
   skip-cert-verify: true
-  sni: cn2.jp.fastline0927.com
+  sni: ru-25-lz4j.new-wave-split.site
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2106323902
-  password: YlijfGmWucFyK7CWFSvhzNw9
+- name: OT | au1rxx | hysteria2-2124185363
+  password: 710d296d-6531-0001-9dfb-83d79bcc7766
   port: 443
-  server: sky1.tw.fastline0927.com
+  server: 176.114.83.153
   skip-cert-verify: true
-  sni: sky1.tw.fastline0927.com
+  sni: lazpynmupcjfvkguwy.fcloudservices.site
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2106465211
-  password: h_JYIv3UPQtWnndOyzshsUNJ
+- name: OT | au1rxx | hysteria2-2124185365
+  password: dafa26f4-b0d0-0001-a1f4-ee55881bcf2b
   port: 443
-  server: 134.122.137.141
-  skip-cert-verify: false
-  sni: cn2.jp.fastline0927.com
+  server: 176.114.83.152
+  skip-cert-verify: true
+  sni: jtchadonbqilwqtxuk.fcloudservices.site
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2106693397
-  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+- name: OT | au1rxx | hysteria2-2124185368
+  password: 6856401c-f698-0001-8bcf-e02f37efb252
   port: 443
-  server: kd1.kr.fastline0927.com
-  skip-cert-verify: false
-  sni: kd1.kr.fastline0927.com
+  server: 176.114.83.153
+  skip-cert-verify: true
+  sni: lazpynmupcjfvkguwy.fcloudservices.site
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2106693408
-  password: YlijfGmWucFyK7CWFSvhzNw9
+- name: OT | au1rxx | hysteria2-2124185370
+  password: 486b453a-f004-0001-ad06-c6ef870ba8a8
   port: 443
-  server: sky1.tw.fastline0927.com
-  skip-cert-verify: false
-  sni: sky1.tw.fastline0927.com
+  server: 176.114.83.153
+  skip-cert-verify: true
+  sni: lazpynmupcjfvkguwy.fcloudservices.site
   type: hysteria2
-- name: OT | au1rxx | hysteria2-2106725468
-  password: h_JYIv3UPQtWnndOyzshsUNJ
+- name: OT | au1rxx | hysteria2-2124185379
+  password: 5a443d59a8378f5f29eff436
   port: 443
-  server: cn2.jp.fastline0927.com
-  skip-cert-verify: false
-  sni: cn2.jp.fastline0927.com
+  server: 157.228.182.174
+  skip-cert-verify: true
+  sni: sub.vtornik.space
   type: hysteria2
-- cipher: 2022-blake3-aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1827145330
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-  port: 14384
-  server: 129.150.59.74
+- name: OT | au1rxx | hysteria2-2124185387
+  password: d89d0a2c-f952-0001-ab43-c2d01a858d01
+  port: 443
+  server: 176.114.83.153
+  skip-cert-verify: true
+  sni: lazpynmupcjfvkguwy.fcloudservices.site
+  type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: OT | au1rxx | shadowsocks-1827145928
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.199
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -943,18 +1052,18 @@ proxies:
   server: 82.38.31.157
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1827146070
-  password: Y6R9pAtvxxzmGC
-  port: 8888
-  server: 15.204.246.107
+- cipher: chacha20-ietf-poly1305
+  name: OT | au1rxx | shadowsocks-1827146202
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.46
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146277
+  name: OT | au1rxx | shadowsocks-1827146229
   password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 193.29.139.235
+  port: 8080
+  server: 82.38.31.156
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -962,6 +1071,13 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.186
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: OT | au1rxx | shadowsocks-1827146367
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.39
   type: ss
   udp: true
 - cipher: aes-128-gcm
@@ -972,45 +1088,24 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146394
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  name: OT | au1rxx | shadowsocks-1827146385
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
-  server: 82.38.31.212
+  server: 82.38.31.47
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146441
+  name: OT | au1rxx | shadowsocks-1827146437
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.195
+  server: 82.38.31.213
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146467
+  name: OT | au1rxx | shadowsocks-1827146500
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.217
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146542
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.181
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146568
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.207
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146619
-  password: aduB9HGxQHjA2SBMRjkHX6
-  port: 443
-  server: 102.37.156.224
+  server: 82.38.31.194
   type: ss
   udp: true
 - cipher: aes-128-gcm
@@ -1020,25 +1115,11 @@ proxies:
   server: 173.244.56.9
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146681
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.192
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146843
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.218
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1827146852
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  port: 8080
-  server: 193.29.139.168
+- cipher: aes-128-cfb
+  name: OT | au1rxx | shadowsocks-1827146735
+  password: shadowsocks
+  port: 443
+  server: 109.201.152.181
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1048,11 +1129,25 @@ proxies:
   server: 15.204.246.111
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-1827147187
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+  udp: true
 - cipher: rc4-md5
   name: OT | au1rxx | shadowsocks-1827147315
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 68.183.227.4
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-1827147377
+  password: pKEW8JPByTVTLtM
+  port: 4444
+  server: 15.204.247.244
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -1062,18 +1157,11 @@ proxies:
   server: 137.184.174.93
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1827147481
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.164.175.81
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1827147505
-  password: kDWvXYZoTBcGkC4
-  port: 8881
-  server: 15.204.246.108
+- cipher: rc4-md5
+  name: OT | au1rxx | shadowsocks-1827147700
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.199.42.68
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1105,10 +1193,10 @@ proxies:
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: OT | au1rxx | shadowsocks-1827963676
+  name: OT | au1rxx | shadowsocks-1827963705
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
-  server: 107.155.57.51
+  server: 107.155.57.11
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -1119,10 +1207,10 @@ proxies:
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: OT | au1rxx | shadowsocks-1827963919
+  name: OT | au1rxx | shadowsocks-1827964140
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
-  server: 146.70.61.18
+  server: 138.197.141.58
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -1130,20 +1218,6 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 23.251.121.242
-  type: ss
-  udp: true
-- cipher: aes-256-cfb
-  name: OT | au1rxx | shadowsocks-1827969515
-  password: aQqJbtwFGcCCaeL3
-  port: 9063
-  server: 217.30.10.44
-  type: ss
-  udp: true
-- cipher: aes-256-cfb
-  name: OT | au1rxx | shadowsocks-1827983920
-  password: 1234!@#$
-  port: 1774
-  server: 49.254.204.133
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -1172,6 +1246,20 @@ proxies:
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 79.110.53.169
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: OT | au1rxx | shadowsocks-1830344687
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 178.83.185.156
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-1853341677
+  password: pKEW8JPByTVTLtM
+  port: 443
+  server: 15.204.247.244
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -1209,11 +1297,18 @@ proxies:
   server: 128.1.186.132
   type: ss
   udp: true
+- cipher: rc4-md5
+  name: OT | au1rxx | shadowsocks-1870576373
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 146.70.46.214
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1875022930
+  name: OT | au1rxx | shadowsocks-1875022929
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.18
+  server: 202.50.253.90
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1252,20 +1347,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1875023009
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1875023019
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.63
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1875023024
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -1287,31 +1368,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1875023050
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1875129451
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 193.151.160.18
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1886895658
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.165
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-1955228289
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-1875129452
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.215.201.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1329,17 +1396,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1957196934
+  name: OT | au1rxx | shadowsocks-1958949299
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.107.226.140
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1958949310
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.22.17.129
+  server: 23.150.152.38
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1357,10 +1417,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959019494
+  name: OT | au1rxx | shadowsocks-1959019489
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.40.57.133
+  server: 167.17.64.22
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1371,20 +1431,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959020488
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.121.43.225
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959020492
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1959021479
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -1392,10 +1438,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959022476
+  name: OT | au1rxx | shadowsocks-1959021485
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 193.108.116.98
+  server: 137.184.89.151
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-1959021490
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.63.99
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1427,13 +1480,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959047520
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.51.22
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1959047521
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -1455,17 +1501,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959048538
+  name: OT | au1rxx | shadowsocks-1959048527
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.40.57.138
+  server: 38.114.120.221
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959049522
+  name: OT | au1rxx | shadowsocks-1959048535
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.121.43.231
+  server: 167.17.64.27
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1483,17 +1529,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959050517
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.189
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1959050518
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.40.57.135
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-1959050522
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.140.247
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1518,10 +1564,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959069405
+  name: OT | au1rxx | shadowsocks-1959069402
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.88.63.39
+  server: 149.88.106.73
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-1959070398
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.127
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1546,13 +1599,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-1959071401
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.137.99.183
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1959112349
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -1566,11 +1612,25 @@ proxies:
   server: 216.172.144.199
   type: ss
   udp: true
+- cipher: chacha20-ietf-poly1305
+  name: OT | au1rxx | shadowsocks-1998921125
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  port: 42878
+  server: news.bushyjenz.cyou
+  type: ss
+  udp: true
 - cipher: aes-128-gcm
   name: OT | au1rxx | shadowsocks-2014181277
   password: Bwlqh7GcFB
   port: 53758
   server: jpa.123069.xyz
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: OT | au1rxx | shadowsocks-2014574605
+  password: Bwlqh7GcFB
+  port: 53758
+  server: 168.138.205.100
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1602,10 +1662,24 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
+  name: OT | au1rxx | shadowsocks-2064848398
+  password: WSyL4XTwNsdv
+  port: 443
+  server: 108.181.121.178
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
   name: OT | au1rxx | shadowsocks-2066778717
   password: 6yzcGxLalx0T
   port: 443
   server: 108.181.88.2
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: OT | au1rxx | shadowsocks-2072360304
+  password: qItG8SueYQcP
+  port: 443
+  server: 108.181.121.170
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -1615,18 +1689,11 @@ proxies:
   server: 108.181.133.138
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-2072374957
-  password: TyWIy6paiFUX
-  port: 443
-  server: 38.99.82.34
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-2072423676
-  password: ncIkubmoDGslAA
-  port: 443
-  server: 208.69.78.133
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2072887482
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1644,10 +1711,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887492
+  name: OT | au1rxx | shadowsocks-2072887489
   password: '123456'
   port: 5555
-  server: 8.216.9.190
+  server: 47.245.54.15
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1665,6 +1732,27 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2072887497
+  password: '123456'
+  port: 5555
+  server: 8.209.221.183
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2072887499
+  password: '123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2072887500
+  password: '123456'
+  port: 5555
+  server: 8.216.10.204
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-2072887501
   password: '123456'
   port: 5555
@@ -1679,31 +1767,24 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887506
-  password: '123456'
-  port: 5555
-  server: 8.216.4.158
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887507
-  password: '123456'
-  port: 5555
-  server: 8.216.17.19
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887512
-  password: '123456'
-  port: 5555
-  server: 8.216.3.83
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-2072887518
   password: '123456'
   port: 5555
   server: 8.216.9.41
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2072887522
+  password: '123456'
+  port: 5555
+  server: 8.216.8.185
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2072887523
+  password: '123456'
+  port: 5555
+  server: 8.211.131.30
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1714,17 +1795,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887528
+  name: OT | au1rxx | shadowsocks-2072887536
   password: '123456'
   port: 5555
-  server: 47.91.2.13
+  server: 8.216.8.0
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887534
+  name: OT | au1rxx | shadowsocks-2072887537
   password: '123456'
   port: 5555
-  server: 8.209.198.176
+  server: 8.209.249.190
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1735,31 +1816,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2072887539
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-2072887542
   password: '123456'
   port: 5555
   server: 8.216.8.84
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887545
-  password: '123456'
-  port: 5555
-  server: 47.91.18.202
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887547
-  password: '123456'
-  port: 5555
-  server: 8.216.15.55
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887549
-  password: '123456'
-  port: 5555
-  server: 8.216.18.189
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1770,10 +1837,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887555
+  name: OT | au1rxx | shadowsocks-2072887551
   password: '123456'
   port: 5555
-  server: 8.216.18.139
+  server: 8.216.3.160
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2072887558
+  password: '123456'
+  port: 5555
+  server: 8.211.128.146
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1784,10 +1858,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887560
+  name: OT | au1rxx | shadowsocks-2072887561
   password: '123456'
-  port: 6666
-  server: 8.216.17.86
+  port: 5555
+  server: 8.216.8.176
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1798,108 +1872,157 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2072887564
+  name: OT | au1rxx | shadowsocks-2072887565
   password: '123456'
   port: 5555
-  server: 8.209.199.75
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-2073981816
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-2074020386
-  password: G5p6ww4o67HB
-  port: 443
-  server: 108.181.9.202
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-2077042400
-  password: A6034C4106C14A54EBB79A3F9B843297
-  port: 23331
-  server: 198.46.171.187
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: OT | au1rxx | shadowsocks-2079514827
-  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
-  port: 19327
-  server: 62.210.101.87
-  type: ss
-  udp: true
-- cipher: aes-256-cfb
-  name: OT | au1rxx | shadowsocks-2095296570
-  password: amazonskr05
-  port: 443
-  server: 34.253.72.154
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: OT | au1rxx | shadowsocks-2098530510
-  password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
-  port: 17938
-  server: 103.106.228.33
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: OT | au1rxx | shadowsocks-2102970569
-  password: Ec3+m3PsJxJrUQ7QZ5CLC90NV634egsE
-  port: 18854
-  server: 69.10.61.54
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: OT | au1rxx | shadowsocks-2103891205
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 63.179.5.211
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: OT | au1rxx | shadowsocks-2105675098
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  port: 443
-  server: 107.151.141.238
+  server: 8.216.19.169
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: OT | au1rxx | shadowsocks-2106401718
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-sg8131.shopingggg.ir
+  name: OT | au1rxx | shadowsocks-2072887566
+  password: '123456'
+  port: 5555
+  server: 47.91.15.175
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-2106532705
-  password: wZMrP9NAAYp7RVDmqUjnEg
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2072966355
+  password: '123456'
+  port: 5555
+  server: 47.74.24.29
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: OT | au1rxx | shadowsocks-2095296574
+  password: amazonskr05
   port: 443
-  server: 167.17.179.141
+  server: 43.110.53.59
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-2106532708
-  password: 3f0WaDdGrH08WaAjYUSHsn
+- cipher: aes-256-cfb
+  name: OT | au1rxx | shadowsocks-2095296576
+  password: amazonskr05
   port: 443
-  server: 103.115.17.193
+  server: 47.254.200.156
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-2106532710
-  password: dWCGkTcOaSWCXCFsL9fe2r
+- cipher: 2022-blake3-chacha20-poly1305
+  name: OT | au1rxx | shadowsocks-2107541780
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
-  server: 91.149.237.222
+  server: 107.151.141.5
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: OT | au1rxx | shadowsocks-2108822404
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 3.36.73.23
+  name: OT | au1rxx | shadowsocks-2111155188
+  password: 86d13a1c9e334f6b9e0373de70c51847
+  port: 1080
+  server: 172.237.13.73
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: OT | au1rxx | shadowsocks-2113105126
+  password: amazonskr05
+  port: 443
+  server: 13.124.183.182
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: OT | au1rxx | shadowsocks-2113105131
+  password: amazonskr05
+  port: 443
+  server: 47.250.217.116
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: OT | au1rxx | shadowsocks-2113105133
+  password: amazonskr05
+  port: 443
+  server: 3.36.122.11
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: OT | au1rxx | shadowsocks-2115982761
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 18.170.97.53
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: OT | au1rxx | shadowsocks-2117795565
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 3.9.13.148
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: OT | au1rxx | shadowsocks-2119350670
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.247.232.41
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: OT | au1rxx | shadowsocks-2120168863
+  password: amazonskr05
+  port: 443
+  server: 47.250.162.67
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: OT | au1rxx | shadowsocks-2120168865
+  password: amazonskr05
+  port: 443
+  server: 47.250.37.244
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: OT | au1rxx | shadowsocks-2120168866
+  password: amazonskr05
+  port: 443
+  server: 47.250.209.214
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: OT | au1rxx | shadowsocks-2120168867
+  password: amazonskr05
+  port: 443
+  server: 47.250.51.167
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: OT | au1rxx | shadowsocks-2120706079
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.216.85.209
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: OT | au1rxx | shadowsocks-2121156913
+  password: DMOtVNe6RODF8kRMNmzCrw
+  port: 157
+  server: 201.79.86.171
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: OT | au1rxx | shadowsocks-2121641932
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  port: 443
+  server: 89.127.4.25
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: OT | au1rxx | shadowsocks-2121794308
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  port: 443
+  server: 89.127.4.118
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: OT | au1rxx | shadowsocks-2124087681
+  password: 3042ff85fdcd417596b4924248632819
+  port: 1080
+  server: sg-telegram-khp25-viber-09773510813.premiumx.giize.com
   type: ss
   udp: true
 - name: OT | au1rxx | trojan-2091505485
@@ -1910,244 +2033,90 @@ proxies:
   sni: 173.234.15.84
   type: trojan
   udp: true
-- name: OT | au1rxx | trojan-2095127434
+- name: OT | au1rxx | trojan-2101654677
+  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
+  port: 443
+  server: 176.122.173.224
+  skip-cert-verify: true
+  sni: ''
+  type: trojan
+  udp: true
+- name: OT | au1rxx | trojan-2107914097
   password: Z5lvhmLqSc
   port: 48994
-  server: 173.234.15.84
+  server: matrix.phonicsindia.mobi
   skip-cert-verify: true
   sni: ''
   type: trojan
   udp: true
-- name: OT | au1rxx | trojan-2097575682
-  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
-  port: 9443
-  server: jpk.wentibuxiaobuda.xyz
+- name: OT | au1rxx | trojan-2114092522
+  password: 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV
+  port: 8443
+  server: 136.176.67.243
+  skip-cert-verify: false
+  sni: fr.pipewer.com
+  type: trojan
+  udp: true
+- name: OT | au1rxx | trojan-2115495789
+  password: a75243d0f5c2e31bd6c8c118b4f6442f81ad
+  port: 443
+  server: 176.122.173.224
+  skip-cert-verify: true
+  sni: 176.122.173.224
+  type: trojan
+  udp: true
+- name: OT | au1rxx | trojan-2119902150
+  password: gkar06wxcx9xu4uw
+  port: 443
+  server: free.free-host.store
+  skip-cert-verify: true
+  sni: www.go…
+  type: trojan
+  udp: true
+- name: OT | au1rxx | trojan-2120207591
+  password: gkar06wxcx9xu4uw
+  port: 443
+  server: free.free-host.store
   skip-cert-verify: false
   sni: ''
   type: trojan
   udp: true
-- name: OT | au1rxx | trojan-2102551533
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 3756
-  server: t06.emfast.top
-  skip-cert-verify: false
-  sni: t06.emfast.top
-  type: trojan
-  udp: true
-- name: OT | au1rxx | trojan-2102863524
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 3756
-  server: 66.212.28.12
-  skip-cert-verify: false
-  sni: t06.emfast.top
-  type: trojan
-  udp: true
-- name: OT | au1rxx | trojan-2102863539
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 8620
-  server: 66.212.28.12
-  skip-cert-verify: false
-  sni: t07.emfast.top
-  type: trojan
-  udp: true
-- name: OT | au1rxx | trojan-2103343660
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 8620
-  server: t07.emfast.top
-  skip-cert-verify: false
-  sni: t07.emfast.top
-  type: trojan
-  udp: true
-- name: OT | au1rxx | trojan-2107914102
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 3756
-  server: t06.emfast.top
+- name: OT | au1rxx | trojan-2121171837
+  password: gkar06wxcx9xu4uw
+  port: 443
+  server: free.free-host.store
   skip-cert-verify: true
-  sni: ''
+  sni: tiktok.com
   type: trojan
   udp: true
-- name: OT | au1rxx | trojan-2107914117
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 8620
-  server: 66.212.28.12
+- name: OT | au1rxx | trojan-2121287391
+  password: gkar06wxcx9xu4uw
+  port: 443
+  server: free.free-host.store
   skip-cert-verify: true
-  sni: ''
+  sni: m.youtube.com
   type: trojan
   udp: true
-- name: OT | au1rxx | trojan-2108400533
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 8620
-  server: t07.emfast.top
+- name: OT | au1rxx | trojan-2121287392
+  password: gkar06wxcx9xu4uw
+  port: 443
+  server: free.free-host.store
   skip-cert-verify: true
-  sni: t07.emfast.top
+  sni: www.googleapis.cn
   type: trojan
   udp: true
-- name: OT | au1rxx | trojan-2109237191
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  port: 3756
-  server: 66.212.28.12
-  skip-cert-verify: true
-  sni: t06.emfast.top
+- name: OT | au1rxx | trojan-2125260121
+  password: gkar06wxcx9xu4uw
+  port: 443
+  server: free.free-host.store
+  skip-cert-verify: false
+  sni: free.free-host.store
   type: trojan
   udp: true
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1827146910
+  name: OT | au1rxx | vless-1827147157
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.231
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1827147364
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.89
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1827162802
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.163
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1827162804
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.35
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1827267306
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.90
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1827835706
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  server: edge.bookmai.com
-  servername: mother-earth.fyi
-  tls: true
-  type: vless
-  udp: true
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1827975754
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: ef1d3554c652a436
-  server: 87.199.205.28
-  servername: vkvd754.okcdn.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1828293927
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.168
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1828293967
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.202
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1828293979
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.163
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1828295045
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: a9c11b06829163c9
-  server: 87.199.205.28
-  servername: vkvd754.okcdn.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1828372915
-  network: raw
   port: 443
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
@@ -2160,95 +2129,25 @@ proxies:
   uuid: d65cc14c-f53f-4fe2-b262-97856601319c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1828373905
-  network: raw
+  name: OT | au1rxx | vless-1827151131
+  network: tcp
   port: 443
   reality-opts:
-    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
-    short-id: a3a578ab
-  server: 185.95.231.156
+    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
+    short-id: 1d86d17709852910
+  server: 86.54.28.75
   servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1828531841
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.163
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1828532126
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.202
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1828532231
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.89
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1831099315
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.231
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: OT | au1rxx | vless-1831099319
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  server: 169.40.42.74
-  servername: yahoo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-- name: OT | au1rxx | vless-1832863507
+  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
+- name: OT | au1rxx | vless-1827153402
   network: ws
-  port: 30016
-  server: 69.48.201.136
+  port: 14430
+  server: 95.174.68.188
   type: vless
   udp: true
-  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
 proxy-groups:
 - name: Auto
   type: url-test
