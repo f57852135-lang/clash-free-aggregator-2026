@@ -1,57 +1,56 @@
 {
-  "generated_at_utc": "2026-12-07T13:38:12Z",
+  "generated_at_utc": "2026-12-09T16:53:56Z",
   "mode": "openclash-mihomo",
   "successful_sources": 4,
   "enabled_sources": 4,
-  "raw_nodes": 1736,
-  "unique_nodes": 891,
+  "raw_nodes": 1738,
+  "unique_nodes": 869,
   "published_nodes": 300,
   "publication": "updated",
   "sources": [
     {
       "source": "au1rxx",
-      "fetched": 1774,
-      "valid": 1680,
+      "fetched": 1804,
+      "valid": 1684,
       "error": null
     },
     {
       "source": "zhuhai",
-      "fetched": 41,
-      "valid": 40,
+      "fetched": 33,
+      "valid": 32,
       "error": null
     },
     {
       "source": "pawdroid",
-      "fetched": 10,
-      "valid": 10,
+      "fetched": 7,
+      "valid": 7,
       "error": null
     },
     {
       "source": "steam100",
-      "fetched": 6,
-      "valid": 6,
+      "fetched": 15,
+      "valid": 15,
       "error": null
     }
   ],
   "protocols": {
-    "hysteria2": 90,
-    "vless": 15,
-    "http": 25,
-    "trojan": 12,
-    "ss": 151,
-    "socks5": 7
+    "hysteria2": 75,
+    "ss": 143,
+    "http": 27,
+    "vless": 37,
+    "socks5": 16,
+    "trojan": 2
   },
   "regions": {
-    "Other": 267,
-    "Australia": 2,
-    "France": 5,
+    "Other": 277,
+    "Germany": 1,
+    "France": 2,
+    "Hong Kong": 2,
     "Japan": 2,
-    "Germany": 5,
-    "United States": 12,
-    "Hong Kong": 1,
     "Netherlands": 3,
-    "Singapore": 1,
-    "South Korea": 2
+    "Singapore": 2,
+    "South Korea": 2,
+    "United States": 9
   },
-  "v2rayn_uris": 275
+  "v2rayn_uris": 273
 }
