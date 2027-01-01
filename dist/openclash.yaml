@@ -27,12 +27,12 @@ proxies:
   flow: xtls-rprx-vision
 - name: OT | steam100 | HTTP-1
   type: http
-  server: 35.92.175.130
+  server: 35.93.57.55
   port: 3128
-- name: CA | zhuhai | CA - zhuhai.uk
+- name: FR | zhuhai | FR - zhuhai.uk 02
   type: http
-  server: 149.88.98.81
-  port: 9443
+  server: 51.15.185.53
+  port: 443
   tls: true
   skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-1827145791
@@ -42,30 +42,28 @@ proxies:
   skip-cert-verify: true
   sni: whatsapp.com
   type: hysteria2
-- name: NL | pawdroid | 荷兰+V2CROSS.COM
+- name: FR | pawdroid | 法国+OVH
   type: vless
-  server: 95.155.131.160
-  port: 52014
+  server: drdrqex.omegagr.online
+  port: 8443
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
+  uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  network: xhttp
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: drdrqex.omegagr.online
+  client-fingerprint: chrome
+- name: DE | zhuhai | DE - zhuhai.uk
+  type: vless
+  server: 31.70.206.203
+  port: 443
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
   flow: xtls-rprx-vision
-- name: OT | steam100 | HTTP-2
-  type: http
-  server: 134.199.192.3
-  port: 3128
-- name: FR | zhuhai | FR - zhuhai.uk
-  type: http
-  server: 146.70.253.162
-  port: 9443
   tls: true
-  skip-cert-verify: true
+  servername: storage.yandexcloud.net
+  client-fingerprint: safari
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
 - name: OT | au1rxx | hysteria2-1827534250
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -73,49 +71,56 @@ proxies:
   skip-cert-verify: true
   sni: 127.0.0.1
   type: hysteria2
-- name: OT | pawdroid | 南非+V2CROSS.COM
+- name: FR | pawdroid | 法国+V2CROSS.COM
   type: vless
-  server: 45.198.0.90
-  port: 10443
+  server: 185.126.66.103
+  port: 8444
   udp: true
-  uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
   network: xhttp
   tls: true
-  reality-opts:
-    public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
-    short-id: 5df35bd583ca9bb0
-  servername: sirnichki.online
+  servername: ru-366-72e2.tunel-to-russia.site
   client-fingerprint: firefox
-- name: DE | zhuhai | DE - zhuhai.uk
-  type: http
-  server: 213.109.163.119
-  port: 443
-  username: 'null'
-  password: 'null'
+- name: DE | zhuhai | DE - zhuhai.uk 01
+  type: vless
+  server: 48.102.236.10
+  port: 2083
+  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+  udp: true
+  network: ws
   tls: true
-  skip-cert-verify: true
+  servername: speedtestmark.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /vless-ws
 - name: OT | au1rxx | hysteria2-1828150748
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
   skip-cert-verify: true
   type: hysteria2
-- name: UK | pawdroid | 英国+桑德兰大学
+- name: FR | pawdroid | 法国+国际航空电讯集团公司(SITA)
   type: vless
-  server: es1.efv.me
+  server: 57.128.159.177
   port: 443
   udp: true
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  network: xhttp
+  uuid: 0574bf4a-8d71-4eb0-898c-e0505d2bcd06
+  network: tcp
   tls: true
-  servername: es1.efv.me
+  reality-opts:
+    public-key: ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k
+    short-id: 91caff7495c0
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: HK | zhuhai | HK - zhuhai.uk
-  type: socks5
-  server: 8.210.157.145
-  port: 6666
-  username: '6666'
-  password: '6666'
+  flow: xtls-rprx-vision
+- name: DE | zhuhai | DE - zhuhai.uk 02
+  type: http
+  server: 167.172.172.190
+  port: 443
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  sni: a7acacbe.acsnet.co
 - name: OT | au1rxx | hysteria2-1828372442
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -123,26 +128,27 @@ proxies:
   skip-cert-verify: true
   sni: vpn-tw-002.fastervpn.world
   type: hysteria2
-- name: US | pawdroid | 美国+Muskingum+College
+- name: OT | pawdroid | 以色列+V2CROSS.COM
   type: vless
-  server: 143.246.195.157
-  port: 8448
+  server: 79.182.39.16
+  port: 443
   udp: true
-  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
-  network: tcp
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  network: grpc
   tls: true
   reality-opts:
-    public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI
-    short-id: 497b9fa9b6050f45
-  servername: www.loopia.se
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: HK | zhuhai | HK - zhuhai.uk 02
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- name: HK | zhuhai | HK - zhuhai.uk
   type: socks5
-  server: 8.217.208.190
-  port: 3060
-  username: '123'
-  password: '123'
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
 - name: OT | au1rxx | hysteria2-1828373224
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
@@ -150,14 +156,19 @@ proxies:
   skip-cert-verify: true
   sni: www.bing.com
   type: hysteria2
+- name: OT | pawdroid | 北美地区+V2CROSS.COM
+  type: ss
+  server: 169.197.141.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: JP | zhuhai | JP - zhuhai.uk
-  type: http
-  server: jpgmo102-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  skip-cert-verify: true
+  type: socks5
+  server: 103.248.150.66
+  port: 42000
+  username: paZFN3JA
+  password: EGJDy5Kg
 - name: OT | au1rxx | hysteria2-1832765364
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -165,16 +176,27 @@ proxies:
   skip-cert-verify: true
   sni: 127.0.0.1
   type: hysteria2
-- name: JP | zhuhai | JP - zhuhai.uk 02
-  type: trojan
-  server: jp008.421421.xyz
-  port: 20230
-  password: 062d5dc4-1831-4902-b9ad-db45c5cf6db7
-  tls: true
-  sni: www.alibaba.com
-  skip-cert-verify: true
+- name: US | pawdroid | 美国+CloudFlare节点
+  type: vless
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  udp: true
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
   network: ws
-  ws-opts: null
+  tls: true
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  ws-opts:
+    path: /vless
+    headers: {}
+- name: JP | zhuhai | JP - zhuhai.uk 02
+  type: vless
+  server: 139.180.196.38
+  port: 443
+  uuid: 48338df9-8669-4cad-9157-f61644df1c9f
+  tls: true
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
 - name: OT | au1rxx | hysteria2-1832765412
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -182,6 +204,16 @@ proxies:
   skip-cert-verify: true
   sni: t.me
   type: hysteria2
+- name: US | pawdroid | 美国+麻省理工学院
+  type: vless
+  server: 18.239.83.57
+  port: 443
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: xhttp
+  tls: true
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
 - name: JP | zhuhai | JP - zhuhai.uk 03
   type: http
   server: fan.571589.xyz
@@ -189,54 +221,63 @@ proxies:
   username: 'null'
   password: 'null'
   tls: true
-  skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-1832904601
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
   type: hysteria2
-- name: NL | zhuhai | NL - zhuhai.uk
-  type: http
-  server: 84.17.47.146
-  port: 9002
-  username: 'null'
-  password: 'null'
+- name: 'US | pawdroid | 美国+麻省理工学院 #2'
+  type: vless
+  server: 18.239.83.214
+  port: 443
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: xhttp
   tls: true
-  sni: 84.17.47.146
-  skip-cert-verify: true
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+- name: JP | zhuhai | JP - zhuhai.uk 04
+  type: vmess
+  server: 129.225.236.29
+  port: 26965
+  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
+    headers:
+      Host: www.bing.com
 - name: OT | au1rxx | hysteria2-1853331617
   password: b0917015b656b3dd2286b5633af0c5c1
   port: 50160
   server: 31.57.248.176
   skip-cert-verify: true
   type: hysteria2
-- name: OT | zhuhai | BR - zhuhai.uk 01
-  type: vless
-  server: 151.243.137.69
-  port: 443
-  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
-    short-id: 6e2db02bd362b772
+- name: JP | zhuhai | JP - zhuhai.uk 05
+  type: hysteria2
+  server: 13.196.35.44
+  port: 49307
+  password: tpzxaho1n5mupwef
+  sni: 3x-iu2.huanghaha.ccwu.cc
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 44pj46y61b51vh47
 - name: OT | au1rxx | hysteria2-1871753077
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.89
   skip-cert-verify: true
   type: hysteria2
-- name: OT | zhuhai | CH - zhuhai.uk
+- name: JP | zhuhai | JP - zhuhai.uk 06
   type: http
-  server: 146.70.126.50
-  port: 9443
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
   tls: true
-  skip-cert-verify: true
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
 - name: OT | au1rxx | hysteria2-1929366684
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
@@ -244,23 +285,43 @@ proxies:
   skip-cert-verify: true
   sni: promo.betust.net
   type: hysteria2
-- name: OT | zhuhai | CN - zhuhai.uk
-  type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
+- name: JP | zhuhai | JP - zhuhai.uk 07
+  type: http
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-2073302088
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
   server: 179.254.94.184
   skip-cert-verify: true
   type: hysteria2
-- name: OT | zhuhai | CN - zhuhai.uk 02
+- name: OT | zhuhai | CL - zhuhai.uk 01
+  type: vless
+  server: 207.210.103.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: OT | au1rxx | hysteria2-2089595085
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.54
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
+  type: hysteria2
+- name: OT | zhuhai | CN - zhuhai.uk
   type: vmess
   server: 120.48.133.162
   port: 10086
@@ -269,19 +330,6 @@ proxies:
   cipher: auto
   network: ws
   ws-opts: null
-- name: OT | au1rxx | hysteria2-2089595085
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.54
-  skip-cert-verify: true
-  sni: vpn-hk-004.fastervpn.world
-  type: hysteria2
-- name: OT | zhuhai | GB - zhuhai.uk
-  type: http
-  server: 84.233.178.33
-  port: 9443
-  tls: true
-  skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-2219622599
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -289,20 +337,14 @@ proxies:
   skip-cert-verify: true
   sni: maps.google.com
   type: hysteria2
-- name: OT | zhuhai | GB - zhuhai.uk 01
-  type: vless
-  server: 201.24.113.15
-  port: 7443
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  udp: true
-  network: ws
+- name: OT | zhuhai | ID - zhuhai.uk
+  type: http
+  server: 103.86.117.202
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-  servername: rockdash113.argonaft2.online
-  client-fingerprint: chrome
-  ws-opts:
-    path: /api
-    headers:
-      Host: rockdash113.argonaft2.online
+  skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-2219622601
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
@@ -310,12 +352,13 @@ proxies:
   skip-cert-verify: true
   sni: maps.google.com
   type: hysteria2
-- name: OT | zhuhai | ID - zhuhai.uk
-  type: socks5
-  server: 202.155.99.180
-  port: 62000
-  username: gebHTLF6
-  password: APJ7RmY9
+- name: OT | zhuhai | ID - zhuhai.uk 02
+  type: http
+  server: 178.248.73.58
+  port: 443
+  tls: true
+  sni: 178.248.73.58
+  skip-cert-verify: true
 - name: OT | au1rxx | hysteria2-2233452249
   password: 21a94b87-449a-4542-8537-af5f97599d5b
   port: 33000
@@ -323,18 +366,15 @@ proxies:
   skip-cert-verify: true
   sni: maps.google.com
   type: hysteria2
-- name: OT | zhuhai | LV - zhuhai.uk 01
-  type: vless
-  server: 31.76.104.19
-  port: 2083
-  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
-  udp: true
-  network: ws
+- name: OT | zhuhai | ID - zhuhai.uk 03
+  type: http
+  server: 103.86.117.202
+  port: 443
+  username: 'null'
+  password: 'null'
   tls: true
-  servername: onecloudstream.com
-  client-fingerprint: firefox
-  ws-opts:
-    path: /vless-ws
+  sni: 103.86.117.202
+  skip-cert-verify: true
 - cipher: chacha20-ietf-poly1305
   name: OT | au1rxx | shadowsocks-1827146277
   password: oZIoA69Q8yhcQV8ka3Pa3A
@@ -342,12 +382,15 @@ proxies:
   server: 193.29.139.235
   type: ss
   udp: true
-- name: OT | zhuhai | MX - zhuhai.uk
-  type: socks5
-  server: 144.225.47.106
-  port: 42000
-  username: DJy1T0dt
-  password: sZnD8GTz
+- name: OT | zhuhai | IL - zhuhai.uk
+  type: http
+  server: 62.90.77.30
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+  sni: 62.90.77.30
+  skip-cert-verify: true
 - cipher: aes-128-gcm
   name: OT | au1rxx | shadowsocks-1827146667
   password: shadowsocks
@@ -355,12 +398,12 @@ proxies:
   server: 173.244.56.9
   type: ss
   udp: true
-- name: OT | zhuhai | MX - zhuhai.uk 02
-  type: socks5
-  server: 144.225.47.8
-  port: 42000
-  username: Tek2x6av
-  password: DJy1T0dt
+- name: OT | zhuhai | LU - zhuhai.uk
+  type: http
+  server: 185.221.132.242
+  port: 443
+  tls: true
+  skip-cert-verify: true
 - cipher: rc4-md5
   name: OT | au1rxx | shadowsocks-1827147700
   password: 14fFPrbezE3HDZzsMOr6
@@ -368,15 +411,14 @@ proxies:
   server: 138.199.42.68
   type: ss
   udp: true
-- name: OT | zhuhai | SE - zhuhai.uk
-  type: hysteria2
-  server: 104.105.96.100
-  port: 31443
-  password: 04c4700a3651e49d3504ecb345220e1a979b74740c7e7eb8e75a29aa61f4471b
-  sni: api.push.apple.com
+- name: OT | zhuhai | PL - zhuhai.uk
+  type: http
+  server: 151.115.54.133
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
   skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD
 - cipher: rc4-md5
   name: OT | au1rxx | shadowsocks-1828226964
   password: 14fFPrbezE3HDZzsMOr6
@@ -384,10 +426,10 @@ proxies:
   server: 68.183.227.236
   type: ss
   udp: true
-- name: OT | zhuhai | SE - zhuhai.uk 02
+- name: SG | zhuhai | SG - zhuhai.uk
   type: http
-  server: 79.142.77.63
-  port: 443
+  server: 66.42.49.247
+  port: 8443
   tls: true
   skip-cert-verify: true
 - cipher: rc4-md5
@@ -397,9 +439,9 @@ proxies:
   server: 79.110.53.169
   type: ss
   udp: true
-- name: SG | zhuhai | SG - zhuhai.uk
+- name: SG | zhuhai | SG - zhuhai.uk 02
   type: http
-  server: 154.26.138.216
+  server: 38.55.192.122
   port: 443
   tls: true
   skip-cert-verify: true
@@ -410,12 +452,13 @@ proxies:
   server: 128.1.186.132
   type: ss
   udp: true
-- name: SG | zhuhai | SG - zhuhai.uk 02
-  type: http
-  server: 38.55.192.122
-  port: 443
+- name: KR | zhuhai | KR - zhuhai.uk
+  type: trojan
+  server: Sclass-A1.catcat321.com
+  port: 20088
+  password: e8f019dd-e3d6-4af4-a8ef-1c3431c74fb7
   tls: true
-  skip-cert-verify: true
+  sni: hk.catxstar.com
 - cipher: chacha20-ietf-poly1305
   name: OT | au1rxx | shadowsocks-1953255566
   password: DZRy4Q3QH0jUGfKFl2jDCZ
@@ -423,11 +466,13 @@ proxies:
   server: 138.197.89.234
   type: ss
   udp: true
-- name: SG | zhuhai | SG - zhuhai.uk 03
-  type: http
-  server: 154.26.138.240
-  port: 443
+- name: TW | zhuhai | TW - zhuhai.uk
+  type: trojan
+  server: ddrr2.tube-cat.com
+  port: 41795
+  password: e8f019dd-e3d6-4af4-a8ef-1c3431c74fb7
   tls: true
+  sni: r.tw5.cat.bilibili.com
   skip-cert-verify: true
 - cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1957196928
@@ -436,10 +481,12 @@ proxies:
   server: 216.106.178.169
   type: ss
   udp: true
-- name: KR | zhuhai | KR - zhuhai.uk
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
+- name: US | zhuhai | US - zhuhai.uk
+  type: http
+  server: 38.95.111.226
+  port: 9443
+  tls: true
+  skip-cert-verify: true
 - cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1958949310
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -447,10 +494,12 @@ proxies:
   server: 38.22.17.129
   type: ss
   udp: true
-- name: US | zhuhai | US - zhuhai.uk
+- name: US | zhuhai | US - zhuhai.uk 02
   type: http
-  server: 24.142.229.178
-  port: 8090
+  server: 138.199.35.206
+  port: 9002
+  username: 'null'
+  password: None
   tls: true
   skip-cert-verify: true
 - cipher: aes-256-gcm
@@ -460,13 +509,20 @@ proxies:
   server: 149.40.57.133
   type: ss
   udp: true
-- name: US | zhuhai | US - zhuhai.uk 02
-  type: http
-  server: 20.42.108.114
+- name: US | zhuhai | US - zhuhai.uk 04
+  type: vless
+  server: minimize-evenness.cdn-content.com
   port: 443
+  uuid: 72a258a9-281d-41ae-a9d9-2247064923e0
+  udp: true
+  network: ws
   tls: true
-  sni: 20.42.108.114
-  skip-cert-verify: true
+  servername: minimize-evenness.cdn-content.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
 - cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1959020487
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -474,12 +530,20 @@ proxies:
   server: 172.111.38.72
   type: ss
   udp: true
-- name: US | zhuhai | US - zhuhai.uk 03
-  type: http
-  server: 152.233.50.145
-  port: 9443
+- name: US | zhuhai | US - zhuhai.uk 05
+  type: vless
+  server: 151.101.1.242
+  port: 443
+  uuid: 9b733a43-cf91-4ba0-bd76-6ca8b42e827a
+  udp: true
+  network: ws
   tls: true
-  skip-cert-verify: true
+  servername: piracy-android.video-streams.org
+  client-fingerprint: firefox
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
 - cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1959023481
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -487,13 +551,6 @@ proxies:
   server: 162.251.62.31
   type: ss
   udp: true
-- name: US | zhuhai | US - zhuhai.uk 04
-  type: http
-  server: 47.90.206.169
-  port: 7615
-  tls: true
-  sni: 47.90.206.169
-  skip-cert-verify: true
 - cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1959023489
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -501,12 +558,6 @@ proxies:
   server: 67.220.73.178
   type: ss
   udp: true
-- name: US | zhuhai | US - zhuhai.uk 05
-  type: http
-  server: 162.244.227.36
-  port: 443
-  tls: true
-  skip-cert-verify: true
 - cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1959048522
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -514,12 +565,6 @@ proxies:
   server: 38.91.107.19
   type: ss
   udp: true
-- name: US | zhuhai | US - zhuhai.uk 06
-  type: http
-  server: 138.199.35.209
-  port: 9002
-  tls: true
-  skip-cert-verify: true
 - cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-1959050518
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -527,14 +572,6 @@ proxies:
   server: 149.40.57.135
   type: ss
   udp: true
-- name: US | zhuhai | US - zhuhai.uk 07
-  type: http
-  server: 138.199.35.207
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
 - cipher: aes-256-gcm
   name: OT | au1rxx | shadowsocks-2049963431
   password: itzvpn@321
@@ -2136,6 +2173,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.83.209.126
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: OT | au1rxx | shadowsocks-2208905996
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 68.67.199.162
   type: ss
   udp: true
 proxy-groups:

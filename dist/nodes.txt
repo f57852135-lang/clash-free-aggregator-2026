@@ -1,74 +1,73 @@
 OT | au1rxx | hysteria2-1827145601
 FR | pawdroid | 法国+AMEN网络
 OT | steam100 | HTTP-1
-CA | zhuhai | CA - zhuhai.uk
+FR | zhuhai | FR - zhuhai.uk 02
 OT | au1rxx | hysteria2-1827145791
-NL | pawdroid | 荷兰+V2CROSS.COM
-OT | steam100 | HTTP-2
-FR | zhuhai | FR - zhuhai.uk
-OT | au1rxx | hysteria2-1827534250
-OT | pawdroid | 南非+V2CROSS.COM
+FR | pawdroid | 法国+OVH
 DE | zhuhai | DE - zhuhai.uk
+OT | au1rxx | hysteria2-1827534250
+FR | pawdroid | 法国+V2CROSS.COM
+DE | zhuhai | DE - zhuhai.uk 01
 OT | au1rxx | hysteria2-1828150748
-UK | pawdroid | 英国+桑德兰大学
-HK | zhuhai | HK - zhuhai.uk
+FR | pawdroid | 法国+国际航空电讯集团公司(SITA)
+DE | zhuhai | DE - zhuhai.uk 02
 OT | au1rxx | hysteria2-1828372442
-US | pawdroid | 美国+Muskingum+College
-HK | zhuhai | HK - zhuhai.uk 02
+OT | pawdroid | 以色列+V2CROSS.COM
+HK | zhuhai | HK - zhuhai.uk
 OT | au1rxx | hysteria2-1828373224
+OT | pawdroid | 北美地区+V2CROSS.COM
 JP | zhuhai | JP - zhuhai.uk
 OT | au1rxx | hysteria2-1832765364
+US | pawdroid | 美国+CloudFlare节点
 JP | zhuhai | JP - zhuhai.uk 02
 OT | au1rxx | hysteria2-1832765412
+US | pawdroid | 美国+麻省理工学院
 JP | zhuhai | JP - zhuhai.uk 03
 OT | au1rxx | hysteria2-1832904601
-NL | zhuhai | NL - zhuhai.uk
+US | pawdroid | 美国+麻省理工学院 #2
+JP | zhuhai | JP - zhuhai.uk 04
 OT | au1rxx | hysteria2-1853331617
-OT | zhuhai | BR - zhuhai.uk 01
+JP | zhuhai | JP - zhuhai.uk 05
 OT | au1rxx | hysteria2-1871753077
-OT | zhuhai | CH - zhuhai.uk
+JP | zhuhai | JP - zhuhai.uk 06
 OT | au1rxx | hysteria2-1929366684
-OT | zhuhai | CN - zhuhai.uk
+JP | zhuhai | JP - zhuhai.uk 07
 OT | au1rxx | hysteria2-2073302088
-OT | zhuhai | CN - zhuhai.uk 02
+OT | zhuhai | CL - zhuhai.uk 01
 OT | au1rxx | hysteria2-2089595085
-OT | zhuhai | GB - zhuhai.uk
+OT | zhuhai | CN - zhuhai.uk
 OT | au1rxx | hysteria2-2219622599
-OT | zhuhai | GB - zhuhai.uk 01
-OT | au1rxx | hysteria2-2219622601
 OT | zhuhai | ID - zhuhai.uk
+OT | au1rxx | hysteria2-2219622601
+OT | zhuhai | ID - zhuhai.uk 02
 OT | au1rxx | hysteria2-2233452249
-OT | zhuhai | LV - zhuhai.uk 01
+OT | zhuhai | ID - zhuhai.uk 03
 OT | au1rxx | shadowsocks-1827146277
-OT | zhuhai | MX - zhuhai.uk
+OT | zhuhai | IL - zhuhai.uk
 OT | au1rxx | shadowsocks-1827146667
-OT | zhuhai | MX - zhuhai.uk 02
+OT | zhuhai | LU - zhuhai.uk
 OT | au1rxx | shadowsocks-1827147700
-OT | zhuhai | SE - zhuhai.uk
+OT | zhuhai | PL - zhuhai.uk
 OT | au1rxx | shadowsocks-1828226964
-OT | zhuhai | SE - zhuhai.uk 02
-OT | au1rxx | shadowsocks-1828227588
 SG | zhuhai | SG - zhuhai.uk
-OT | au1rxx | shadowsocks-1870576350
+OT | au1rxx | shadowsocks-1828227588
 SG | zhuhai | SG - zhuhai.uk 02
-OT | au1rxx | shadowsocks-1953255566
-SG | zhuhai | SG - zhuhai.uk 03
-OT | au1rxx | shadowsocks-1957196928
+OT | au1rxx | shadowsocks-1870576350
 KR | zhuhai | KR - zhuhai.uk
-OT | au1rxx | shadowsocks-1958949310
+OT | au1rxx | shadowsocks-1953255566
+TW | zhuhai | TW - zhuhai.uk
+OT | au1rxx | shadowsocks-1957196928
 US | zhuhai | US - zhuhai.uk
-OT | au1rxx | shadowsocks-1959019494
+OT | au1rxx | shadowsocks-1958949310
 US | zhuhai | US - zhuhai.uk 02
-OT | au1rxx | shadowsocks-1959020487
-US | zhuhai | US - zhuhai.uk 03
-OT | au1rxx | shadowsocks-1959023481
+OT | au1rxx | shadowsocks-1959019494
 US | zhuhai | US - zhuhai.uk 04
-OT | au1rxx | shadowsocks-1959023489
+OT | au1rxx | shadowsocks-1959020487
 US | zhuhai | US - zhuhai.uk 05
+OT | au1rxx | shadowsocks-1959023481
+OT | au1rxx | shadowsocks-1959023489
 OT | au1rxx | shadowsocks-1959048522
-US | zhuhai | US - zhuhai.uk 06
 OT | au1rxx | shadowsocks-1959050518
-US | zhuhai | US - zhuhai.uk 07
 OT | au1rxx | shadowsocks-2049963431
 OT | au1rxx | shadowsocks-2072887492
 OT | au1rxx | shadowsocks-2169787318
@@ -298,3 +297,4 @@ OT | au1rxx | shadowsocks-2208015671
 OT | au1rxx | shadowsocks-2208015672
 OT | au1rxx | shadowsocks-2208264285
 OT | au1rxx | shadowsocks-2208904994
+OT | au1rxx | shadowsocks-2208905996
